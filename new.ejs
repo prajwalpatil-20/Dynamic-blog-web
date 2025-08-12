@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Create New Post</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>➕ New Post</h1>
+    <form action="/posts" method="POST">
+      <label>Title:</label>
+      <input type="text" name="title" required>
+
+      <label>Author:</label>
+      <input type="text" name="username" required>
+
+      <label>Content:</label>
+      <textarea name="content" rows="6" required></textarea>
+
+      <button type="submit" class="btn">Create Post</button>
+      <a href="/posts" class="cancel">Cancel</a>
+    </form>
+  </div>
+</body>
+</html>
